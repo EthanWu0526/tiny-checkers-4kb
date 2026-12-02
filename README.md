@@ -1,7 +1,12 @@
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/EthanWu0526/tiny-checkers-4kb/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/EthanWu0526/tiny-checkers-4kb/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 # tiny-checkers-01
 
 A checkers engine in 4 KB of Python, written for the make.fun bounty
 "The strongest checkers engine in 4 KB of Python, 1 December 2026".
+See the bounty: https://make.fun/bounty/tiny-checkers-01-run-20261201
 
 `main.py` is the whole engine (3,786 bytes): bitboard move generation
 (compulsory capture, multi-jump, crowning ends the move), negamax
